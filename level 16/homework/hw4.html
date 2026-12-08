@@ -1,0 +1,123 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Job Application</title>
+
+    <style>
+        body {
+            background-color: #e9efff;
+            font-family: Arial;
+        }
+
+        .container { 
+            background-color: white;
+            width: 400px;
+            margin: 40px auto;
+            padding: 25px;
+            border-radius: 15px;
+            box-shadow: 0 0 15px #aaa;
+        }
+
+        h1 {
+            text-align: center;
+            color: #304ffe;
+        }
+
+        input, select {
+            width: 100%;
+            padding: 10px;
+            margin-top: 7px;
+            margin-bottom: 15px;
+            box-sizing: border-box;
+            border: 1px solid #ccc;
+            border-radius: 6px;
+        }
+
+        input[type="radio"],
+        input[type="checkbox"] {
+            width: auto;
+        }
+
+        button {
+            width: 100%;
+            padding: 12px;
+            background-color: #4585cf;
+            color: white;
+            border: none;
+            border-radius: 7px;
+            cursor: pointer;
+        }
+
+        label {
+            font-weight: bold;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>Job Application</h1>
+
+    <form>
+
+        <label>First Name</label>
+        <input type="text" name="firstname" placeholder="Enter first name" required>
+
+        <label>Last Name</label>
+        <input type="text" name="lastname" placeholder="Enter last name" required>
+
+        <label>Phone Number</label>
+        <input type="tel" name="phone" placeholder="Enter phone number" required>
+
+        <label>Email</label>
+        <input type="email" name="email" placeholder="Enter email" required>
+
+        <label>Gender</label><br>
+        <input type="radio" name="gender" value="male" required> Male
+        <input type="radio" name="gender" value="female"> Female
+        <input type="radio" name="gender" value="other"> Other
+
+        <br><br>
+
+        <label>Date of Birth</label>
+        <input type="date" name="birthday" required>
+
+        <label>Position</label>
+        <select name="position" required>
+            <option value="">Choose position</option>
+            <option value="frontend">Frontend</option>
+            <option value="backend">Backend</option>
+            <option value="fullstack">Fullstack</option>
+        </select>
+
+        <label>Experience Level</label><br>
+        <input type="radio" name="experience" value="beginner" required> Beginner
+        <br>
+        <input type="radio" name="experience" value="intermediate"> Intermediate
+        <br>
+        <input type="radio" name="experience" value="advanced"> Advanced
+
+        <br><br>
+
+        <label>Skills</label><br>
+        <input type="checkbox" name="skills" value="HTML"> HTML
+        <br>
+        <input type="checkbox" name="skills" value="CSS"> CSS
+        <br>
+        <input type="checkbox" name="skills" value="JavaScript"> JavaScript
+        <br>
+        <input type="checkbox" name="skills" value="Python"> Python
+
+        <br><br>
+
+        <button type="submit">Submit Application</button>
+
+    </form>
+
+</div>
+
+</body>
+</html>
